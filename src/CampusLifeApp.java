@@ -24,6 +24,30 @@ public class CampusLifeApp {
         System.out.println(task3);
         System.out.println(task4);
 
+        int totalRemaining = 0;
+
+        AssignmentTask[] tasks = {task1, task2, task3, task4};
+
+        System.out.println("\nChecking urgent tasks:");
+        for (AssignmentTask t : tasks) {
+            if (t.isUrgent()) {
+                System.out.println("URGENT -> " + t);
+            }
+
+            if (!t.isCompleted()) {
+                totalRemaining += t.getEstimatedHours();
+            }
+        }
+
+        System.out.println("\nTotal remaining hours: " + totalRemaining);
+
+        task1.markCompleted();
+
+        System.out.println("\nAfter marking one completed:");
+        System.out.println(task1);
+
+
     }
+
 }
 
