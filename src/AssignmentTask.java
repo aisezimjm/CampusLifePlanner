@@ -12,5 +12,32 @@ public class AssignmentTask {
         this.daysUntilDue = daysUntilDue;
         this.completed = false;
     }
+    public String getTitle() {
+        return title;
+    }
+
+    public Course getCourse() {
+        return course;
+    }
+
+    public int getEstimatedHours() {
+        return estimatedHours;
+    }
+
+    public int getDaysUntilDue() {
+        return daysUntilDue;
+    }
+
+    public boolean isCompleted() {
+        return completed;
+    }
+
+    public void markCompleted() {
+        completed = true;
+    }
+
+    public boolean isUrgent() {
+        return daysUntilDue <= 2 && !completed;
+    }
 
 }
