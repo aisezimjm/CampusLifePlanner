@@ -9,5 +9,16 @@ public class Course {
         this.instructor = instructor;
         this.credits = credits;
     }
+    public String getName() {
+        return name;
+    }
+
+    public String getInstructor() {
+        return instructor;
+    }
+
+    public int getCredits() {
+        return credits;
+    }
 
 }
