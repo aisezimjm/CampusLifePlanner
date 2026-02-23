@@ -39,5 +39,13 @@ public class AssignmentTask {
     public boolean isUrgent() {
         return daysUntilDue <= 2 && !completed;
     }
+    @Override
+    public String toString() {
+        return "AssignmentTask{title='" + title +
+                "', course='" + course.getName() +
+                "', estHours=" + estimatedHours +
+                ", dueIn=" + daysUntilDue +
+                ", completed=" + completed + "}";
+    }
 
 }
