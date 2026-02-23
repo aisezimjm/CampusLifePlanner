@@ -17,5 +17,10 @@ public class StudySession {
     public double hours() {
         return minutes / 60.0;
     }
+    @Override
+    public String toString() {
+        return "StudySession{course='" + course.getName() +
+                "', minutes=" + minutes + "}";
+    }
 
 }
