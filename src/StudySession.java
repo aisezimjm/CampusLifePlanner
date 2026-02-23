@@ -6,5 +6,16 @@ public class StudySession {
         this.course = course;
         this.minutes = minutes;
     }
+    public Course getCourse() {
+        return course;
+    }
+
+    public int getMinutes() {
+        return minutes;
+    }
+
+    public double hours() {
+        return minutes / 60.0;
+    }
 
 }
